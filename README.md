@@ -76,6 +76,7 @@ A collection of Data Structures and Algorithms problem solutions from various co
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/sahuabhishek2953-rgb/Data-Structure-and-Algorithm-/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/sahuabhishek2953-rgb/Data-Structure-and-Algorithm-/tree/master/3310-remove-methods-from-project) |
 ## Enumeration
 |  |
